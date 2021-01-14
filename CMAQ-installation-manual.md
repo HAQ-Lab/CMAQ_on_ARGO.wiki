@@ -172,8 +172,8 @@ $ ./config_cmaq.csh gcc
 # Compile ICON preprocess:
 
 ```
-$cd PREP/icon/scripts
-$    -./bldit_icon.csh gcc
+$ cd PREP/icon/scripts
+$ ./bldit_icon.csh gcc
 
 ```
 .........Check icon execution.........
@@ -193,10 +193,12 @@ $ ./run_icon.csh
 # Compile BCON preprocess
 
 ```
-    -cd /projects/HAQ_LAB/mrasel/cmaq/Build_CMAQ/CMAQ_Project/PREP/bcon/scripts
-    -./bldit_bcon.csh gcc
+$ cd /projects/HAQ_LAB/mrasel/cmaq/Build_CMAQ/CMAQ_Project/PREP/bcon/scripts
+
+$ ./bldit_bcon.csh gcc
     .....If you see file “BCON_v532_profile.exe“, it has built successfully
-    -ls -al BLD_BCON_v532_gcc/BCON_v532.exe
+
+$ ls -al BLD_BCON_v532_gcc/BCON_v532.exe
         .....If you see file “BCON_v532_profile.exe“, it has built successfully
 ```
 
